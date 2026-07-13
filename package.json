@@ -1,0 +1,16 @@
+{
+  "name": "appa-da-blockchain-logistics",
+  "private": true,
+  "version": "1.0.0",
+  "description": "블록체인 기반 해운 물류 거래 관리 시스템 (IMO APPA-DA)",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "build:frontend": "npm run build --workspace frontend",
+    "build:backend": "npm run build --workspace backend"
+  }
+}
