@@ -30,10 +30,10 @@ export default {
         },
       },
       fontFamily: {
-        display: ['"Spectral"', 'Georgia', 'serif'],
-        body: ['"Inter"', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
-      },
+        display: ['"Pretendard"', 'Pretendard', 'Pretendard'],
+        body: ['"Pretendard"', 'Pretendard', 'Pretendard'],
+        mono: ['"Pretendard"', 'Pretendard', 'SFMono-Regular', 'monospace'],
+      },  
       backgroundImage: {
         'chart-lines':
           'linear-gradient(rgba(226,184,115,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(226,184,115,0.06) 1px, transparent 1px)',
